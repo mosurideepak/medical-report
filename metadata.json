@@ -1,0 +1,6 @@
+{
+  "name": "Medical Report Chatbot",
+  "description": "A RAG-powered medical report analysis and Q&A chatbot using Python, Streamlit, FAISS, Sentence Transformers, Gemini API, and Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

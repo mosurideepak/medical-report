@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/
+!.streamlit/config.toml
+
+# FAISS / Vector storage cache
+faiss_index/
+*.faiss
+*.pkl
+
+# Uploaded medical reports / Temporary data
+uploads/
+temp/
+*.pdf
+
+# Environment variables & API keys
+.env
+.env.local
+firebase_credentials.json
+serviceAccountKey.json
+
+# Node & Build artifacts (for workspace)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+*.log
